@@ -3,8 +3,18 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f2e9">
     <title>Woodcrest LLC</title>
+    <link rel="icon" href="assets/woodcrest-logo.svg" type="image/svg+xml">
     <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        background: #f4f2e9;
+      }
+
       body {
         min-height: 100vh;
         display: grid;
@@ -13,15 +23,38 @@
         background: #f4f2e9;
         color: #16342b;
       }
+
+      main {
+        width: min(90vw, 36rem);
+        padding: 2rem;
+        text-align: center;
+      }
+
+      .logo {
+        display: block;
+        width: min(78vw, 22rem);
+        height: auto;
+        margin: 0 auto 0.25rem;
+      }
+
       h1 {
-        margin: 1rem;
-        font: 500 clamp(2.5rem, 8vw, 5.5rem) Georgia, serif;
-        letter-spacing: -0.035em;
+        margin: 0;
+        font: 500 clamp(2rem, 6vw, 3.75rem) Georgia, serif;
+        letter-spacing: -0.03em;
         text-align: center;
       }
     </style>
   </head>
   <body>
-    <main><h1>Woodcrest LLC</h1></main>
+    <main>
+      <img
+        class="logo"
+        src="assets/woodcrest-logo.svg"
+        alt="Woodcrest"
+        width="480"
+        height="400"
+      >
+      <h1>Woodcrest LLC</h1>
+    </main>
   </body>
 </html>
